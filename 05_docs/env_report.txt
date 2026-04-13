@@ -1,0 +1,6 @@
+python: 3.9.6 (default, Oct 17 2025, 17:15:53) 
+[Clang 17.0.0 (clang-1700.4.4.1)]
+executable: /Users/samanthazh/Documents/RedditBan/.venv/bin/python
+platform: macOS-26.2-arm64-arm-64bit
+requests: 2.32.5
+pyyaml: 6.0.3

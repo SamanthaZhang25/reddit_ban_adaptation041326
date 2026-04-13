@@ -1,0 +1,19 @@
+{
+  "candidate_user_definition": "All users with at least one pre-ban comment in a treated subreddit.",
+  "candidate_users_count": 194594,
+  "core_user_definition": "core_users_v2 = users with activity_score >= 3 under the existing 4-point rule.",
+  "core_users_v2_count": 35955,
+  "panel_output_csv": "03_panel/user_day_panel_20200329_20200929.csv",
+  "panel_user_count": 30749,
+  "panel_user_day_rows": 2160423,
+  "platform_wide_panel_window_utc": {
+    "end": "2020-09-29T00:00:00Z",
+    "start": "2020-03-29T00:00:00Z"
+  },
+  "treated_subreddit_user_identification_window_utc": {
+    "end": "2020-04-10T00:00:00Z",
+    "start": "2019-11-01T00:00:00Z"
+  },
+  "treated_subreddits_count": 15,
+  "user_identifier": "author_fullname"
+}

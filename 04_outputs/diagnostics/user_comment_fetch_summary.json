@@ -1,0 +1,2599 @@
+{
+  "batch_results": [
+    {
+      "batch_number": 103,
+      "comment_rows_written": 37367,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00103.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 104,
+      "comment_rows_written": 35690,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00104.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 105,
+      "comment_rows_written": 33020,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00105.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 106,
+      "comment_rows_written": 31535,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00106.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 107,
+      "comment_rows_written": 32976,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00107.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 108,
+      "comment_rows_written": 38992,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00108.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 109,
+      "comment_rows_written": 35868,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00109.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 110,
+      "comment_rows_written": 31091,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00110.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 111,
+      "comment_rows_written": 30939,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00111.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 112,
+      "comment_rows_written": 44844,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00112.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 113,
+      "comment_rows_written": 41307,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00113.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 114,
+      "comment_rows_written": 41132,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00114.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 115,
+      "comment_rows_written": 34503,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00115.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 116,
+      "comment_rows_written": 43035,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00116.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 117,
+      "comment_rows_written": 28037,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00117.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 118,
+      "comment_rows_written": 39103,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00118.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 119,
+      "comment_rows_written": 46754,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00119.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 120,
+      "comment_rows_written": 33128,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00120.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 121,
+      "comment_rows_written": 32430,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00121.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 122,
+      "comment_rows_written": 38774,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00122.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 123,
+      "comment_rows_written": 37776,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00123.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 124,
+      "comment_rows_written": 39421,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00124.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 125,
+      "comment_rows_written": 23823,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00125.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 126,
+      "comment_rows_written": 52843,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00126.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 127,
+      "comment_rows_written": 40845,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00127.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 128,
+      "comment_rows_written": 41124,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00128.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 129,
+      "comment_rows_written": 30619,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00129.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 130,
+      "comment_rows_written": 49806,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00130.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 131,
+      "comment_rows_written": 25144,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00131.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 132,
+      "comment_rows_written": 30740,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00132.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 133,
+      "comment_rows_written": 46594,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00133.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 134,
+      "comment_rows_written": 28306,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00134.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 135,
+      "comment_rows_written": 44917,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00135.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 136,
+      "comment_rows_written": 42477,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00136.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 137,
+      "comment_rows_written": 38142,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00137.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 138,
+      "comment_rows_written": 31415,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00138.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 139,
+      "comment_rows_written": 43653,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00139.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 140,
+      "comment_rows_written": 38347,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00140.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 141,
+      "comment_rows_written": 31275,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00141.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 142,
+      "comment_rows_written": 33522,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00142.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 143,
+      "comment_rows_written": 39738,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00143.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 144,
+      "comment_rows_written": 50556,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00144.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 145,
+      "comment_rows_written": 44540,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00145.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 146,
+      "comment_rows_written": 50795,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00146.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 147,
+      "comment_rows_written": 46374,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00147.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 148,
+      "comment_rows_written": 64419,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00148.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 149,
+      "comment_rows_written": 53151,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00149.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 150,
+      "comment_rows_written": 39883,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00150.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 151,
+      "comment_rows_written": 39257,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00151.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 152,
+      "comment_rows_written": 46351,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00152.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 153,
+      "comment_rows_written": 41011,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00153.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 154,
+      "comment_rows_written": 38958,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00154.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 155,
+      "comment_rows_written": 48693,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00155.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 156,
+      "comment_rows_written": 39531,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00156.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 157,
+      "comment_rows_written": 37129,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00157.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 158,
+      "comment_rows_written": 42018,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00158.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 159,
+      "comment_rows_written": 39811,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00159.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 160,
+      "comment_rows_written": 43817,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00160.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 161,
+      "comment_rows_written": 39207,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00161.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 162,
+      "comment_rows_written": 40597,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00162.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 163,
+      "comment_rows_written": 37166,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00163.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 164,
+      "comment_rows_written": 39091,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00164.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 165,
+      "comment_rows_written": 62027,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00165.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 166,
+      "comment_rows_written": 49682,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00166.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 167,
+      "comment_rows_written": 41287,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00167.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 168,
+      "comment_rows_written": 60089,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00168.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 169,
+      "comment_rows_written": 59861,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00169.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 170,
+      "comment_rows_written": 37872,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00170.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 171,
+      "comment_rows_written": 44685,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00171.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 172,
+      "comment_rows_written": 31631,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00172.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 173,
+      "comment_rows_written": 48906,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00173.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 174,
+      "comment_rows_written": 40135,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00174.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 175,
+      "comment_rows_written": 39550,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00175.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 176,
+      "comment_rows_written": 29060,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00176.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 177,
+      "comment_rows_written": 47196,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00177.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 178,
+      "comment_rows_written": 37255,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00178.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 179,
+      "comment_rows_written": 37816,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00179.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 180,
+      "comment_rows_written": 54551,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00180.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 181,
+      "comment_rows_written": 49203,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00181.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 182,
+      "comment_rows_written": 66271,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00182.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 183,
+      "comment_rows_written": 41752,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00183.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 184,
+      "comment_rows_written": 37547,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00184.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 185,
+      "comment_rows_written": 40189,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00185.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 186,
+      "comment_rows_written": 49862,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00186.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 187,
+      "comment_rows_written": 47514,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00187.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 188,
+      "comment_rows_written": 40040,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00188.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 189,
+      "comment_rows_written": 45097,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00189.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 190,
+      "comment_rows_written": 48614,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00190.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 191,
+      "comment_rows_written": 45819,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00191.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 192,
+      "comment_rows_written": 58047,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00192.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 193,
+      "comment_rows_written": 54271,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00193.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 194,
+      "comment_rows_written": 53587,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00194.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 195,
+      "comment_rows_written": 36061,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00195.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 196,
+      "comment_rows_written": 39874,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00196.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 197,
+      "comment_rows_written": 36291,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00197.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 198,
+      "comment_rows_written": 37514,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00198.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 199,
+      "comment_rows_written": 35394,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00199.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 200,
+      "comment_rows_written": 48681,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00200.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 201,
+      "comment_rows_written": 50928,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00201.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 202,
+      "comment_rows_written": 59067,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00202.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 203,
+      "comment_rows_written": 42761,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00203.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 204,
+      "comment_rows_written": 38939,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00204.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 205,
+      "comment_rows_written": 42333,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00205.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 206,
+      "comment_rows_written": 36381,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00206.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 207,
+      "comment_rows_written": 83617,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00207.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 208,
+      "comment_rows_written": 38204,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00208.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 209,
+      "comment_rows_written": 43975,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00209.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 210,
+      "comment_rows_written": 43114,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00210.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 211,
+      "comment_rows_written": 35939,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00211.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 212,
+      "comment_rows_written": 51746,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00212.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 213,
+      "comment_rows_written": 58292,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00213.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 214,
+      "comment_rows_written": 35125,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00214.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 215,
+      "comment_rows_written": 47144,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00215.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 216,
+      "comment_rows_written": 48797,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00216.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 217,
+      "comment_rows_written": 46498,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00217.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 218,
+      "comment_rows_written": 44862,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00218.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 219,
+      "comment_rows_written": 59318,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00219.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 220,
+      "comment_rows_written": 51375,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00220.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 221,
+      "comment_rows_written": 41437,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00221.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 222,
+      "comment_rows_written": 65144,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00222.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 223,
+      "comment_rows_written": 48360,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00223.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 224,
+      "comment_rows_written": 47174,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00224.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 225,
+      "comment_rows_written": 49919,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00225.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 226,
+      "comment_rows_written": 40509,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00226.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 227,
+      "comment_rows_written": 39461,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00227.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 228,
+      "comment_rows_written": 51694,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00228.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 229,
+      "comment_rows_written": 48519,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00229.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 230,
+      "comment_rows_written": 38744,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00230.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 231,
+      "comment_rows_written": 44949,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00231.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 232,
+      "comment_rows_written": 38582,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00232.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 233,
+      "comment_rows_written": 117143,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00233.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 234,
+      "comment_rows_written": 50835,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00234.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 235,
+      "comment_rows_written": 44643,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00235.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 236,
+      "comment_rows_written": 41855,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00236.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 237,
+      "comment_rows_written": 47560,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00237.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 238,
+      "comment_rows_written": 37895,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00238.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 239,
+      "comment_rows_written": 47807,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00239.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 240,
+      "comment_rows_written": 76071,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00240.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 241,
+      "comment_rows_written": 44408,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00241.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 242,
+      "comment_rows_written": 74796,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00242.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 243,
+      "comment_rows_written": 41044,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00243.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 244,
+      "comment_rows_written": 53203,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00244.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 245,
+      "comment_rows_written": 48879,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00245.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 246,
+      "comment_rows_written": 48369,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00246.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 247,
+      "comment_rows_written": 45300,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00247.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 248,
+      "comment_rows_written": 57508,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00248.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 249,
+      "comment_rows_written": 50698,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00249.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 250,
+      "comment_rows_written": 56625,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00250.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 251,
+      "comment_rows_written": 54343,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00251.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 252,
+      "comment_rows_written": 42308,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00252.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 253,
+      "comment_rows_written": 50690,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00253.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 254,
+      "comment_rows_written": 55710,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00254.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 255,
+      "comment_rows_written": 55961,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00255.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 256,
+      "comment_rows_written": 59730,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00256.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 257,
+      "comment_rows_written": 55392,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00257.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 258,
+      "comment_rows_written": 45939,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00258.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 259,
+      "comment_rows_written": 37332,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00259.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 260,
+      "comment_rows_written": 54408,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00260.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 261,
+      "comment_rows_written": 55195,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00261.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 262,
+      "comment_rows_written": 53802,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00262.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 263,
+      "comment_rows_written": 43709,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00263.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 264,
+      "comment_rows_written": 45401,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00264.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 265,
+      "comment_rows_written": 55945,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00265.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 266,
+      "comment_rows_written": 51259,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00266.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 267,
+      "comment_rows_written": 53002,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00267.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 268,
+      "comment_rows_written": 51241,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00268.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 269,
+      "comment_rows_written": 63909,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00269.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 270,
+      "comment_rows_written": 53811,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00270.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 271,
+      "comment_rows_written": 60227,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00271.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 272,
+      "comment_rows_written": 87529,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00272.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 273,
+      "comment_rows_written": 60004,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00273.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 274,
+      "comment_rows_written": 49430,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00274.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 275,
+      "comment_rows_written": 59597,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00275.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 276,
+      "comment_rows_written": 76654,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00276.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 277,
+      "comment_rows_written": 71782,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00277.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 278,
+      "comment_rows_written": 67025,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00278.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 279,
+      "comment_rows_written": 63192,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00279.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 280,
+      "comment_rows_written": 62773,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00280.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 281,
+      "comment_rows_written": 57644,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00281.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 282,
+      "comment_rows_written": 63050,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00282.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 283,
+      "comment_rows_written": 59621,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00283.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 284,
+      "comment_rows_written": 56162,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00284.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 285,
+      "comment_rows_written": 62443,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00285.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 286,
+      "comment_rows_written": 50695,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00286.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 287,
+      "comment_rows_written": 123906,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00287.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 288,
+      "comment_rows_written": 61594,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00288.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 289,
+      "comment_rows_written": 67807,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00289.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 290,
+      "comment_rows_written": 57848,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00290.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 291,
+      "comment_rows_written": 126119,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00291.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 292,
+      "comment_rows_written": 55444,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00292.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 293,
+      "comment_rows_written": 57405,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00293.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 294,
+      "comment_rows_written": 57008,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00294.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 295,
+      "comment_rows_written": 64059,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00295.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 296,
+      "comment_rows_written": 52528,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00296.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 297,
+      "comment_rows_written": 70918,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00297.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 298,
+      "comment_rows_written": 57830,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00298.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 299,
+      "comment_rows_written": 66672,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00299.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 300,
+      "comment_rows_written": 70178,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00300.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 301,
+      "comment_rows_written": 62973,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00301.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 302,
+      "comment_rows_written": 68166,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00302.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 303,
+      "comment_rows_written": 60533,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00303.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 304,
+      "comment_rows_written": 86512,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00304.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 305,
+      "comment_rows_written": 64275,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00305.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 306,
+      "comment_rows_written": 66127,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00306.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 307,
+      "comment_rows_written": 143696,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00307.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 308,
+      "comment_rows_written": 60588,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00308.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 309,
+      "comment_rows_written": 94542,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00309.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 310,
+      "comment_rows_written": 71551,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00310.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 311,
+      "comment_rows_written": 72360,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00311.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 312,
+      "comment_rows_written": 136903,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00312.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 313,
+      "comment_rows_written": 77935,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00313.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 314,
+      "comment_rows_written": 83811,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00314.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 315,
+      "comment_rows_written": 145421,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00315.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 316,
+      "comment_rows_written": 152166,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00316.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 317,
+      "comment_rows_written": 77518,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00317.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 318,
+      "comment_rows_written": 67153,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00318.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 319,
+      "comment_rows_written": 146313,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00319.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 320,
+      "comment_rows_written": 84105,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00320.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 321,
+      "comment_rows_written": 77226,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00321.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 322,
+      "comment_rows_written": 80754,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00322.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 323,
+      "comment_rows_written": 82870,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00323.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 324,
+      "comment_rows_written": 102641,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00324.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 325,
+      "comment_rows_written": 87535,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00325.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 326,
+      "comment_rows_written": 74982,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00326.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 327,
+      "comment_rows_written": 82293,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00327.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 328,
+      "comment_rows_written": 82995,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00328.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 329,
+      "comment_rows_written": 89692,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00329.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 330,
+      "comment_rows_written": 71937,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00330.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 331,
+      "comment_rows_written": 82201,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00331.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 332,
+      "comment_rows_written": 75268,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00332.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 333,
+      "comment_rows_written": 87302,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00333.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 334,
+      "comment_rows_written": 96831,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00334.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 335,
+      "comment_rows_written": 99870,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00335.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 336,
+      "comment_rows_written": 104856,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00336.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 337,
+      "comment_rows_written": 96354,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00337.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 338,
+      "comment_rows_written": 96848,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00338.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 339,
+      "comment_rows_written": 93066,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00339.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 340,
+      "comment_rows_written": 95087,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00340.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 341,
+      "comment_rows_written": 91538,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00341.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 342,
+      "comment_rows_written": 105873,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00342.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 343,
+      "comment_rows_written": 121353,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00343.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 344,
+      "comment_rows_written": 118811,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00344.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 345,
+      "comment_rows_written": 111523,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00345.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 346,
+      "comment_rows_written": 131672,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00346.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 347,
+      "comment_rows_written": 117073,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00347.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 348,
+      "comment_rows_written": 110210,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00348.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 349,
+      "comment_rows_written": 125114,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00349.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 350,
+      "comment_rows_written": 124351,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00350.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 351,
+      "comment_rows_written": 150065,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00351.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 352,
+      "comment_rows_written": 152634,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00352.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 353,
+      "comment_rows_written": 143155,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00353.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 354,
+      "comment_rows_written": 159825,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00354.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 355,
+      "comment_rows_written": 155590,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00355.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 356,
+      "comment_rows_written": 238379,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00356.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 357,
+      "comment_rows_written": 209112,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00357.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 358,
+      "comment_rows_written": 484542,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00358.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 359,
+      "comment_rows_written": 583454,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00359.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 100,
+      "users_processed": 100
+    },
+    {
+      "batch_number": 360,
+      "comment_rows_written": 14655936,
+      "empty_result_users": 0,
+      "failed_users": 0,
+      "output_file": "00_raw_data/user_comments/core_users_v2_batch_00360.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 55,
+      "users_processed": 55
+    }
+  ],
+  "batch_size": 100,
+  "end_batch": 360,
+  "input_core_users_csv": "02_users/core_users_v2.csv",
+  "log_root": "logs/user_comments",
+  "raw_root": "00_raw_data/user_comments",
+  "skip_obvious_bots": false,
+  "sort_users": "least_active_first",
+  "start_batch": 103,
+  "total_comment_rows_written": 31283881,
+  "total_empty_result_users": 0,
+  "total_failed_users": 0,
+  "total_users_available": 35955,
+  "total_users_processed": 25755,
+  "window_end_utc": "2020-04-10T00:00:00Z",
+  "window_start_utc": "2019-11-01T00:00:00Z"
+}

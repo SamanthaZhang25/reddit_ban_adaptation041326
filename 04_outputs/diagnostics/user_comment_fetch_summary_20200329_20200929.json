@@ -1,0 +1,29 @@
+{
+  "batch_results": [
+    {
+      "batch_number": 360,
+      "comment_rows_written": 887523,
+      "empty_result_users": 10,
+      "failed_users": 1,
+      "output_file": "00_raw_data/user_comments_20200329_20200929/core_users_v2_batch_00360.jsonl",
+      "stage": "completed_batch",
+      "users_in_batch": 55,
+      "users_processed": 54
+    }
+  ],
+  "batch_size": 100,
+  "end_batch": 360,
+  "input_core_users_csv": "02_users/core_users_v2.csv",
+  "log_root": "logs/user_comments_20200329_20200929",
+  "raw_root": "00_raw_data/user_comments_20200329_20200929",
+  "skip_obvious_bots": false,
+  "sort_users": "least_active_first",
+  "start_batch": 360,
+  "total_comment_rows_written": 887523,
+  "total_empty_result_users": 10,
+  "total_failed_users": 1,
+  "total_users_available": 35955,
+  "total_users_processed": 54,
+  "window_end_utc": "2020-09-29T00:00:00Z",
+  "window_start_utc": "2020-03-29T00:00:00Z"
+}

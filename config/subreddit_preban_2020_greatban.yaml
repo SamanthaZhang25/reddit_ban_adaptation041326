@@ -1,0 +1,47 @@
+data_source:
+  name: "arctic_shift"
+  base_url: "https://arctic-shift.photon-reddit.com/api/comments/search"
+  headers: {}
+
+run:
+  event_name: "reddit_2020_great_ban_preban_subreddit_dataset"
+  ban_date_utc: "2020-06-29T00:00:00Z"
+  start_utc: "2019-11-01T00:00:00Z"
+  end_utc: "2020-04-10T00:00:00Z"
+  subreddits:
+    - "chapotraphouse"
+    - "the_donald"
+    - "darkhumorandmemes"
+    - "consumeproduct"
+    - "gendercritical"
+    - "thenewright"
+    - "soyboys"
+    - "shitneoconssay"
+    - "debatealtright"
+    - "darkjokecentral"
+    - "wojak"
+    - "hatecrimehoaxes"
+    - "ccj2"
+    - "imgoingtohellforthis2"
+    - "oandaexclusiveforum"
+
+io:
+  raw_root: "00_raw_data/subreddit_preban"
+  log_root: "logs/subreddit_preban"
+  limit: "auto"
+  sleep_seconds: 1.0
+  timeout_seconds: 60
+  max_retries: 6
+  backoff_max_seconds: 30
+  early_empty_grace_hours: 24
+
+fetch:
+  fields:
+    - "id"
+    - "author"
+    - "subreddit"
+    - "created_utc"
+    - "body"
+    - "score"
+    - "parent_id"
+    - "link_id"

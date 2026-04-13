@@ -1,0 +1,16 @@
+subreddit,file_name,file_size_bytes,total_rows,in_window_rows,out_of_window_rows,malformed_json_rows,missing_created_utc_rows,missing_author_fullname_rows,missing_author_rows,missing_subreddit_rows,missing_subreddit_id_rows,duplicate_comment_id_rows,min_created_utc,max_created_utc,distinct_subreddit_values,distinct_subreddit_id_values
+ccj2,r_ccj2_comments.jsonl,29097428,22962,22962,0,0,0,3849,0,0,0,0,2019-11-01T00:02:20Z,2020-04-09T23:50:57Z,CCJ2,t5_32cg1
+chapotraphouse,r_chapotraphouse_comments.jsonl,3193578414,2447644,2447644,0,0,0,301025,0,0,0,0,2019-11-01T00:00:06Z,2020-04-09T23:59:54Z,ChapoTrapHouse,t5_3ezs3
+consumeproduct,r_consumeproduct_comments.jsonl,267860777,216011,216011,0,0,0,56089,0,0,0,0,2019-11-01T00:24:16Z,2020-04-09T23:58:44Z,ConsumeProduct,t5_24yh72
+darkhumorandmemes,r_darkhumorandmemes_comments.jsonl,312315957,251685,251685,0,0,0,18090,0,0,0,0,2019-11-01T00:04:47Z,2020-04-09T23:59:55Z,DarkHumorAndMemes,t5_3j3o5
+darkjokecentral,r_darkjokecentral_comments.jsonl,63538267,49345,49345,0,0,0,2949,0,0,0,0,2019-11-01T00:21:00Z,2020-04-09T23:55:49Z,DarkJokeCentral,t5_3k67q
+debatealtright,r_debatealtright_comments.jsonl,95543460,67313,67313,0,0,0,13308,0,0,0,0,2019-11-01T00:02:36Z,2020-04-09T23:59:49Z,DebateAltRight,t5_3gwfd
+gendercritical,r_gendercritical_comments.jsonl,402461101,270910,270910,0,0,0,49323,0,0,0,0,2019-11-01T00:00:25Z,2020-04-09T23:59:29Z,GenderCritical,t5_2yk5v
+hatecrimehoaxes,r_hatecrimehoaxes_comments.jsonl,5348953,4061,4061,0,0,0,540,0,0,0,0,2019-11-01T02:26:02Z,2020-04-08T08:53:50Z,HateCrimeHoaxes,t5_2z8x8
+imgoingtohellforthis2,r_imgoingtohellforthis2_comments.jsonl,5979144,4779,4779,0,0,0,430,0,0,0,0,2019-11-01T00:20:11Z,2020-04-09T23:45:31Z,imgoingtohellforthis2,t5_2x7hn
+oandaexclusiveforum,r_oandaexclusiveforum_comments.jsonl,6736934,5251,5251,0,0,0,414,0,0,0,0,2019-11-01T03:29:56Z,2020-04-09T23:22:53Z,OandAExclusiveForum,t5_py6rv
+shitneoconssay,r_shitneoconssay_comments.jsonl,30914396,24502,24502,0,0,0,5742,0,0,0,0,2019-11-01T00:12:36Z,2020-04-09T23:53:38Z,ShitNeoconsSay,t5_xyvw3
+soyboys,r_soyboys_comments.jsonl,19987860,16489,16489,0,0,0,2645,0,0,0,0,2019-11-01T09:54:39Z,2020-04-09T23:58:09Z,soyboys,t5_3p398
+the_donald,r_the_donald_comments.jsonl,3888759569,2947154,2947154,0,0,0,439369,0,0,0,0,2019-11-01T00:00:08Z,2020-04-09T23:36:09Z,The_Donald,t5_38unr
+thenewright,r_thenewright_comments.jsonl,27198759,21211,21211,0,0,0,3411,0,0,0,0,2019-11-01T00:22:06Z,2020-04-09T23:51:42Z,TheNewRight,t5_3eimm
+wojak,r_wojak_comments.jsonl,10134480,8558,8558,0,0,0,1048,0,0,0,0,2019-11-01T02:52:14Z,2020-04-09T23:59:58Z,Wojak,t5_37e63

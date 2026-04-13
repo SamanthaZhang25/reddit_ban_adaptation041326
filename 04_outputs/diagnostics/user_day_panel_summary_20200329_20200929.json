@@ -1,0 +1,10 @@
+{
+  "ban_date_utc": "2020-06-29T00:00:00Z",
+  "input_clean_comments_csv": "01_clean_data/platform_comments_20200329_20200929.csv",
+  "max_panel_date": "2020-09-28",
+  "min_panel_date": "2020-03-29",
+  "output_panel_csv": "03_panel/user_day_panel_20200329_20200929.csv",
+  "total_comment_rows_scanned": 35177769,
+  "total_unique_users": 30749,
+  "total_user_day_rows": 2160423
+}

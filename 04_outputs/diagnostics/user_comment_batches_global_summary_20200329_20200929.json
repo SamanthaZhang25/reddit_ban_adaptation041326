@@ -1,0 +1,17 @@
+{
+  "batch_summary_csv": "04_outputs/diagnostics/user_comment_batches_summary_20200329_20200929.csv",
+  "global_max_created_utc": "2020-09-28T23:59:59Z",
+  "global_min_created_utc": "2020-03-29T00:00:01Z",
+  "input_root": "00_raw_data/user_comments_20200329_20200929",
+  "malformed_json_rows": 0,
+  "max_batch_number": 360,
+  "min_batch_number": 1,
+  "missing_batch_numbers": [],
+  "missing_created_utc_rows": 0,
+  "missing_source_query_author_rows": 0,
+  "missing_source_user_id_rows": 0,
+  "total_batch_files": 360,
+  "total_rows": 35177769,
+  "total_unique_users_observed": 30749,
+  "user_summary_csv": "04_outputs/diagnostics/user_comment_user_summary_20200329_20200929.csv"
+}

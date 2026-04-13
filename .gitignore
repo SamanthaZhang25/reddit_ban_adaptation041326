@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data and large files
+00_raw_data/
+01_clean_data/
+03_panel/
+logs/
+
+# Large file formats
+*.parquet
+*.jsonl
+*.jsonl.tmp
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Optional: ignore large generated outputs
+04_outputs/**/*.parquet
+04_outputs/**/*.jsonl

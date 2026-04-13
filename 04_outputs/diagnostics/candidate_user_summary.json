@@ -1,0 +1,39 @@
+{
+  "candidate_eligibility": {
+    "min_active_months": 2,
+    "min_comments": 5
+  },
+  "candidate_users_csv": "02_users/candidate_users.csv",
+  "candidate_users_per_subreddit_csv": "04_outputs/diagnostics/candidate_users_per_subreddit.csv",
+  "duplicate_comment_id_count": 0,
+  "input_files": [
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_ccj2_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_chapotraphouse_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_consumeproduct_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_darkhumorandmemes_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_darkjokecentral_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_debatealtright_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_gendercritical_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_hatecrimehoaxes_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_imgoingtohellforthis2_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_oandaexclusiveforum_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_shitneoconssay_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_soyboys_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_the_donald_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_thenewright_comments.jsonl",
+    "00_raw_data/Subreddit_preban_comments_data-tool/r_wojak_comments.jsonl"
+  ],
+  "input_root": "00_raw_data/Subreddit_preban_comments_data-tool",
+  "invalid_missing_user_id_count": 898232,
+  "malformed_json_count": 0,
+  "non_target_subreddit_count": 0,
+  "out_of_window_count": 0,
+  "raw_user_pool_csv": "02_users/raw_user_pool.csv",
+  "total_candidate_users": 65281,
+  "total_input_files": 15,
+  "total_raw_user_pool": 194594,
+  "total_rows_scanned": 6357875,
+  "valid_comment_rows_used": 5459643,
+  "window_end_utc": "2020-04-10T00:00:00Z",
+  "window_start_utc": "2019-11-01T00:00:00Z"
+}

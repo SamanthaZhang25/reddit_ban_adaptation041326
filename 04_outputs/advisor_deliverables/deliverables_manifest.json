@@ -1,0 +1,64 @@
+{
+  "advisor_method_summary": {
+    "candidate_user_definition": "All users with at least one pre-ban comment in a treated subreddit.",
+    "candidate_users_count": 194594,
+    "core_user_definition": "core_users_v2 = users with activity_score >= 3 under the existing 4-point rule.",
+    "core_users_v2_count": 35955,
+    "panel_output_csv": "03_panel/user_day_panel_20200329_20200929.csv",
+    "panel_user_count": 30749,
+    "panel_user_day_rows": 2160423,
+    "platform_wide_panel_window_utc": {
+      "end": "2020-09-29T00:00:00Z",
+      "start": "2020-03-29T00:00:00Z"
+    },
+    "treated_subreddit_user_identification_window_utc": {
+      "end": "2020-04-10T00:00:00Z",
+      "start": "2019-11-01T00:00:00Z"
+    },
+    "treated_subreddits_count": 15,
+    "user_identifier": "author_fullname"
+  },
+  "core_user_summary": {
+    "core_users_v1_csv": "02_users/core_users_v1.csv",
+    "core_users_v2_csv": "02_users/core_users_v2.csv",
+    "input_candidate_users_csv": "02_users/candidate_users.csv",
+    "score_distribution": {
+      "0": 95009,
+      "1": 30090,
+      "2": 33540,
+      "3": 31407,
+      "4": 4548
+    },
+    "scored_candidate_users_csv": "02_users/candidate_users_scored.csv",
+    "scoring_rule": {
+      "comments_threshold_1": 5,
+      "comments_threshold_2": 20,
+      "core_v1_threshold": 2,
+      "core_v2_threshold": 3,
+      "months_threshold": 2,
+      "subreddits_threshold": 2
+    },
+    "share_core_users_v1": 0.357128,
+    "share_core_users_v2": 0.184769,
+    "total_candidate_users": 194594,
+    "total_core_users_v1": 69495,
+    "total_core_users_v2": 35955
+  },
+  "full_panel_summary": {
+    "ban_date_utc": "2020-06-29T00:00:00Z",
+    "input_clean_comments_csv": "01_clean_data/platform_comments_20200329_20200929.csv",
+    "max_panel_date": "2020-09-28",
+    "min_panel_date": "2020-03-29",
+    "output_panel_csv": "03_panel/user_day_panel_20200329_20200929.csv",
+    "total_comment_rows_scanned": 35177769,
+    "total_unique_users": 30749,
+    "total_user_day_rows": 2160423
+  },
+  "panel_rows_in_sample": 770,
+  "panel_sample_csv": "04_outputs/advisor_deliverables/user_day_panel_sample_20200329_20200929.csv",
+  "random_seed": 42,
+  "sample_size_realized": 12,
+  "sample_size_requested": 12,
+  "sample_users_csv": "04_outputs/advisor_deliverables/core_users_v2_sample_users.csv",
+  "sampling_method": "Deterministic random sample of core_users_v2 users using a fixed seed, cycling across available activity-score groups."
+}

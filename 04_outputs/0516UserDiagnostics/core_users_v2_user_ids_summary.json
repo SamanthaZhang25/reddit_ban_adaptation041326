@@ -1,0 +1,8 @@
+{
+  "duplicate_user_id_rows": 0,
+  "input_core_users_csv": "02_users/core_users_v2.csv",
+  "missing_user_id_rows": 0,
+  "output_user_ids_csv": "02_users/core_users_v2_user_ids.csv",
+  "total_rows_scanned": 35955,
+  "unique_user_ids_exported": 35955
+}

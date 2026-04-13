@@ -1,0 +1,16 @@
+{
+  "duplicate_comment_rows": 0,
+  "input_root": "00_raw_data/user_comments_20200329_20200929",
+  "malformed_json_rows": 0,
+  "max_created_utc": "2020-09-28T23:59:59Z",
+  "min_created_utc": "2020-03-29T00:00:01Z",
+  "missing_author_rows": 0,
+  "missing_comment_id_rows": 0,
+  "missing_created_utc_rows": 0,
+  "missing_subreddit_rows": 0,
+  "missing_user_id_rows": 0,
+  "output_csv": "01_clean_data/platform_comments_20200329_20200929.csv",
+  "total_batch_files": 360,
+  "total_rows_scanned": 35177769,
+  "total_rows_written": 35177769
+}

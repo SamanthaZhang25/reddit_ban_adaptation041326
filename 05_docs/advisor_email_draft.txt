@@ -1,0 +1,23 @@
+Subject: Reddit ban project update and panel deliverables
+
+Hi [Advisor Name],
+
+I wanted to send a concise update on the Reddit ban adaptation project.
+
+Using the official KPI tooling, I collected pre-ban comment data for the 15 treated subreddits over the user-identification window from 2019-11-01 to 2020-04-10. From those comments, I defined candidate users as accounts with at least one pre-ban comment in a treated subreddit, using `author_fullname` as the user identifier.
+
+I then assigned each candidate user a 4-point activity score based on pre-ban activity in the treated subreddits: +1 if total pre-ban comments in treated subreddits was at least 5, +1 if it was at least 20, +1 if the user was active in at least 2 months, and +1 if the user posted in at least 2 distinct treated subreddits. The current working sample is `core_users_v2`, defined as users with activity score >= 3. In the current scored file, this yields 194,594 candidate users and 35,955 core users in `core_users_v2`.
+
+I have now completed the platform-wide user-day panel for the analysis window 2020-03-29 to 2020-09-29. The panel is at the user-day level and includes daily comment volume, score, subreddit breadth, and target-versus-non-target comment counts. The completed panel contains 2,160,423 user-day rows covering 30,749 users. The full panel file is too large to email directly, so I am attaching a small sample plus short documentation and summary files.
+
+Attached:
+- a small sample of the user-day panel
+- a one-page method/status summary
+- a short panel variable description
+- the 4-point activity scoring note
+- compact summaries for core users and the completed panel
+
+If useful, I can next send a compressed full panel through an alternate transfer method or prepare a short memo with the main descriptive patterns from the panel.
+
+Best,
+[Your Name]

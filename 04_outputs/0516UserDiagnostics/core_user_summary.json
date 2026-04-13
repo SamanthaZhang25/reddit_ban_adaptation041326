@@ -1,0 +1,26 @@
+{
+  "core_users_v1_csv": "02_users/core_users_v1.csv",
+  "core_users_v2_csv": "02_users/core_users_v2.csv",
+  "input_candidate_users_csv": "02_users/candidate_users.csv",
+  "score_distribution": {
+    "0": 95009,
+    "1": 30090,
+    "2": 33540,
+    "3": 31407,
+    "4": 4548
+  },
+  "scored_candidate_users_csv": "02_users/candidate_users_scored.csv",
+  "scoring_rule": {
+    "comments_threshold_1": 5,
+    "comments_threshold_2": 20,
+    "core_v1_threshold": 2,
+    "core_v2_threshold": 3,
+    "months_threshold": 2,
+    "subreddits_threshold": 2
+  },
+  "share_core_users_v1": 0.357128,
+  "share_core_users_v2": 0.184769,
+  "total_candidate_users": 194594,
+  "total_core_users_v1": 69495,
+  "total_core_users_v2": 35955
+}
